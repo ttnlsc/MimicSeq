@@ -1,0 +1,40 @@
+
+name: mimicseq
+
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+
+dependencies:
+
+  # Python environment
+  - python=3.11
+  - pysam
+  - numpy
+  - pandas
+  - pyyaml
+
+  # Read simulation
+  - wgsim=1.0
+
+  # Reference and interval processing
+  - bedtools
+
+  # Alignment
+  - bwa=0.7.17
+
+  # BAM and VCF processing
+  - samtools
+  - bcftools
+  - htslib
+
+  # Variant spike-in
+  - bamsurgeon=1.4.1
+
+  # Quality control
+  - fastqc
+  - multiqc
+
+  # Development and testing
+  - pytest
