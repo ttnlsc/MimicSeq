@@ -46,7 +46,8 @@ MimicSeq is currently under active development.
 ## Installation
 
 ```
-mamba env create -f environment.ymlmamba activate mimicseq
+mamba env create -f environment.yml
+mamba activate mimicseq
 ```
 
 ## Quick start
@@ -54,13 +55,24 @@ mamba env create -f environment.ymlmamba activate mimicseq
 Extract amplicon sequences from a reference genome:
 
 ```
-bedtools getfasta \    -fi reference.fa \    -bed amplicons.bed \    -fo amplicons.fa
+bedtools getfasta \
+    -fi reference.fa \
+    -bed amplicons.bed \
+    -fo amplicons.fa
 ```
 
 Generate synthetic amplicon reads:
 
 ```
-python scripts/simulate_amplicons.py \    --fasta amplicons.fa \    --out work/sample \    --read-length 150 \    --pairs 200 \    --sigma 0.3 \    --error-rate 0.001 \    --ffpe-error-rate 0.001 \    --seed 42
+python scripts/simulate_amplicons.py \
+    --fasta amplicons.fa \
+    --out work/sample \
+    --read-length 150 \
+    --pairs 200 \
+    --sigma 0.3 \
+    --error-rate 0.001 \
+    --ffpe-error-rate 0.001 \
+    --seed 42
 ```
 
 ### Output files
